@@ -1,0 +1,10 @@
+{
+    "version": 3,
+    "file": "ambient.d.js",
+    "sourceRoot": "",
+    "sources": [
+        "ambient.d.ts"
+    ],
+    "names": [],
+    "mappings": "AAAA,6DAA6D;AAC7D,oCAAoC"
+}
